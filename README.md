@@ -1,15 +1,18 @@
 # news-image-20261128
 
-[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/aip8ai/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/aip8ai/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
 
-One image summing up the world's news of Saturday 28 November 2026: Trump tells Putin to pull back military aggression across Europe and seek a quick Ukraine deal, as Zelenskyy hits back at the "my friend" label; Ukraine downs a Russian jet drone with its Blysk laser for the first time; the EU defers a €45bn Ukraine aid decision to the end of the year; a Thanksgiving storm leaves more than 400,000 US customers without power; a school blast in Afghanistan kills 7 pupils; and Taiwan votes in local elections as China sends warplanes around the island.
+A one-page front page summing up the world's news on Saturday, 28 November 2026. The lead story is Donald Trump urging Vladimir Putin to pull Russian military action back from Europe and pushing for a quick deal to end the war in Ukraine, with Volodymyr Zelenskyy hitting back after Trump called Putin a "friend". Also on the page: Ukraine's Blysk laser system scores its first combat kill, shooting down a Russian Geran jet-powered drone; the EU puts off its €45 billion Ukraine loan decision until the end of the year as three member states object; more than 400,000 customers in the eastern United States are still without power after the Thanksgiving storm; a blast at a school in Kunar province, Afghanistan, kills 7 students and injures more than 90; and voters in Taiwan head to the polls in local elections while mainland Chinese military jets fly around the island.
 
 ## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+mkdir -p out
+MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-<sub>Entered on [make.fun](https://make.fun/?ref=ywvkx9cp&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
+This copies `entry.png` (sitting next to `main.ts`) to `out/entry.png`, verifies the copy is the same size as the original, sets its mode to 0644, and prints the output path, the byte count, and the sha256 of the written file.
+
+Play on make.fun with my referral link: https://make.fun/?ref=ywvkx9cp
